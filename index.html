@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sorpresa</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    height:100vh;
+    overflow:hidden;
+    background:#ffc0cb;
+}
+
+/* Fondo de corazones */
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d88;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-10vh);}
+}
+
+.container{
+    margin-top:120px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    margin:10px;
+    cursor:pointer;
+}
+
+#si{
+    background:#ff4d88;
+    color:white;
+}
+
+#no{
+    background:#555;
+    color:white;
+    position:absolute;
+}
+
+.hidden{
+    display:none;
+}
+
+.poema{
+    max-width:600px;
+    margin:auto;
+    font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container" id="pregunta1">
+<h1>¿QUIERES VER LO QUE HAY ACÁ?</h1>
+
+<button id="si" onclick="respuestaSi()">Sí</button>
+<button id="no">No</button>
+</div>
+
+<div class="container hidden" id="pregunta2">
+<h1>¿Segura?</h1>
+<button id="si2" onclick="mostrarPoema()">Sí</button>
+</div>
+
+<div class="container hidden" id="poema">
+<div class="poema">
+<p>
+Aquí va tu poema ✨<br>
+Puedes escribir lo que quieras aquí.<br>
+Algo romántico o especial.
+</p>
+
+<p>
+Y aquí el texto lindo que quieres poner 💖
+</p>
+</div>
+</div>
+
+<script>
+
+/* corazones flotando */
+function crearCorazon(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+10)+"px";
+    heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(()=>{heart.remove();},6000);
+}
+
+setInterval(crearCorazon,300);
+
+/* botón no escapa */
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover",()=>{
+    const x=Math.random()*window.innerWidth;
+    const y=Math.random()*window.innerHeight;
+    noBtn.style.left=x+"px";
+    noBtn.style.top=y+"px";
+});
+
+/* lógica */
+function respuestaSi(){
+    document.getElementById("pregunta1").classList.add("hidden");
+    document.getElementById("pregunta2").classList.remove("hidden");
+}
+
+function mostrarPoema(){
+    document.getElementById("pregunta2").classList.add("hidden");
+    document.getElementById("poema").classList.remove("hidden");
+}
+
+</script>
+
+</body>
+</html>
+Amorcito, hago esto con mucha dedicación y cariño porque te amo demasiado. Nunca había hecho algo así por alguien; tú eres la única.
+
+Quiero agradecerte por hacerme sentir tan bien a tu lado. Aunque a veces haya problemas, siempre terminamos bien, y eso me hace darme cuenta de lo especial que eres para mí.
+
+Quiero que sepas que para mí no eres cualquiera, porque para mí eres mi vida, mi todo. Todo el tiempo que no hablo contigo me distraigo pensando en ti.
+
+Quiero que sepas que te amo con todo mi ser, porque el espacio de mi corazón es muy pequeño para todo el amor que te tengo.
+
+Gracias por todas las sonrisas que me sacas cada día que hablo contigo. Gracias por entenderme y por amarme. Para mí eres perfecta, inigualable y un montón de cosas hermosas. Y no, amor, no te cambiaría por nadie.
+
+Muchas veces lo he dicho y te lo voy a repetir nuevamente:
+NO AMO NI AMARÉ A NADIE DE LA MISMA MANERA QUE TE AMO A TI.
+
+Perdóname por todos mis errores. Siempre trato de cambiar para que te sientas cómoda y segura conmigo. Perdón por aquellas veces que por mis estupideces te hice sentir mal; no es mi intención, de verdad lo siento.
+
+Quiero ser el novio perfecto para ti, aunque sé que todavía me falta mucho, pero lo intento cada día.
+
+Te amo, Pamela. Eres la única que mis ojos adoran, la dueña de mi corazón. Te amo con el amor más sincero y puro que existe.
+
+Te amo, te amo y te amo.
+
+Esto tal vez no sea la gran cosa, pero espero que al menos te haya sacado una sonrisa. Y recuerda: si algún día dudas de mi amor hacia ti, vuelve a esta página y lee todo lo hermoso que hay en mi corazón.
+
+Porque eres la primera… y la última persona para la que haré algo así. ❤️ quiero que sepas que en cada uno de los universos siempre te escogeria a ti y solo a ti💕💕
